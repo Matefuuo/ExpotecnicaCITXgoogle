@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CITX – Iniciar sesión</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ── Pantalla de carga ── -->
+  <div id="loading-screen">
+    <div class="spinner"></div>
+  </div>
+
+  <!-- ── Tarjeta principal ── -->
+  <div class="page-wrapper">
+    <div class="card" id="login-card">
+
+      <!-- Logo -->
+      <div class="logo-block">
+        <img src="assets/logo.svg" alt="CITX logo" class="logo-img" />
+        <span class="logo-text">CITX</span>
+      </div>
+
+      <!-- Encabezado -->
+      <h1 class="headline">¡Empieza ahora!</h1>
+      <p class="subline">Accede a tu plataforma escolar</p>
+
+      <!-- Botones de acceso -->
+      <div class="btn-group">
+        <button class="btn btn-google" id="btn-google">
+          <img src="assets/google-icon.svg" alt="Google" class="btn-icon" />
+          Iniciar con Google
+        </button>
+        <button class="btn btn-disabled" disabled title="Próximamente">
+          <img src="assets/facebook-icon.svg" alt="Facebook" class="btn-icon" />
+          Iniciar con Facebook
+        </button>
+        <button class="btn btn-disabled" disabled title="Próximamente">
+          <img src="assets/apple-icon.svg" alt="Apple" class="btn-icon" />
+          Iniciar con Apple
+        </button>
+      </div>
+
+      <!-- Registro -->
+      <p class="register-line">
+        ¿Aún no tienes cuenta?
+        <a href="register.html" class="register-link">Regístrate aquí</a>
+      </p>
+
+    </div>
+  </div>
+
+  <!-- ── Toast de error ── -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Firebase SDKs (compat) -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+
+  <!-- Config + lógica -->
+  <script src="js/firebase-config.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
