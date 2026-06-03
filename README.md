@@ -111,3 +111,4 @@ El documento se identifica con el **UID único de Firebase**, no con el email.
 | `auth/unauthorized-domain` | Dominio no autorizado | Agrega el dominio en Auth → Configuración |
 | `auth/popup-blocked` | El navegador bloqueó el popup | Permite popups para tu sitio |
 | `firebaseConfig` con valores `"TU_..."` | No pegaste tus claves | Edita `js/firebase-config.js` |
+# ExpotecnicaCITXgoogle
